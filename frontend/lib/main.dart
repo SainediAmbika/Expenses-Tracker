@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:frontend/screens/login_screen.dart';
 import 'package:frontend/utils/colors.dart';
+
+import 'screens/get_started_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -23,7 +24,7 @@ class _MyAppState extends State<MyApp> {
       ),
       title: 'Expenses Tracker',
       debugShowCheckedModeBanner: false,
-      home: LoginScreen(),
+      home: GetStartedScreen(),
     );
   }
 }

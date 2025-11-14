@@ -9,5 +9,5 @@ app.listen(port, () => {
 });
 
 app.get('/',(req,res)=>{
-    res.send('Hello World...........!!!!!!!!');
+    res.send('This is Expense Tracker Application Backend...!');
 });
